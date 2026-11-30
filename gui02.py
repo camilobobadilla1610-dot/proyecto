@@ -16,9 +16,11 @@ def saludar():  # Función invocada cuando se hace clic
 
 ttk.Label(ventana, text="Nombre:").pack(pady=(16, 4))  # Etiqueta para el campo de entrada
 
-entrada = ttk.Entry(ventana)  # Campo de una línea
-entrada.pack(padx=40)  # Empaquetar con separación y margen lateral
+entrada = ttk.Entry(ventana)  
+entrada.pack(padx=40)  
+
+entrada.pack(padx=20, fill="x")  #
 
 ttk.Button(ventana, text="Saludar", command=saludar).pack(pady=12)  # Botón que invoca la función
 
-ventana.mainloop()  # Ejecutar interfaz
+ventana.mainloop()  #
